@@ -2,6 +2,12 @@
 
 Terminal UI for Pipeline CRM with LLM-powered Q&A.
 
+![Screenshot](docs/screenshots/screenshot.png)
+
+![Screenshot1](docs/screenshots/screenshot1.png)
+
+![Screenshot2](docs/screenshots/screenshot2.png)
+
 ## Features
 
 - **Command-driven interface** — type commands or ask natural language questions
